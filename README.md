@@ -4,7 +4,7 @@
 
 Cerebras builds the Wafer-Scale Engine, a single-wafer AI processor, and runs a fast inference cloud on it. This list collects official docs and tools alongside the community and research work that is otherwise scattered across GitHub, arXiv and supercomputing centres.
 
-This list is community-maintained and is not affiliated with or endorsed by Cerebras Systems.
+This list is community-maintained and is not affiliated with or endorsed by Cerebras Systems. Links were last reviewed on 2026-12-01.
 
 ## Contents
 
@@ -22,6 +22,8 @@ This list is community-maintained and is not affiliated with or endorsed by Cere
   - [Kernels and Applications](#kernels-and-applications)
   - [Developer Tools](#developer-tools)
   - [Tutorials](#tutorials)
+- [Training and Model Zoo](#training-and-model-zoo)
+- [Open Models and Datasets](#open-models-and-datasets)
 - [Community](#community)
 
 ## Official Resources
@@ -172,6 +174,30 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 - [SCI2025_CerebrasWSE_HaloEx](https://github.com/amartyadav/SCI2025_CerebrasWSE_HaloEx) - Tutorial on efficient halo exchange on WSE-3.
 - [ALCF CSL guide](https://docs.alcf.anl.gov/ai-testbed/cerebras/csl/) - Run SDK programs on the simulator and in appliance mode at Argonne.
 - [Supercharge your HPC research with the Cerebras SDK](https://www.cerebras.ai/blog/supercharge-your-hpc-research-with-the-cerebras-sdk) - SDK overview with research highlights.
+
+## Training and Model Zoo
+
+- [modelzoo](https://github.com/Cerebras/modelzoo) - Official PyTorch reference models, data tools and configs for Wafer-Scale Clusters.
+- [Model Zoo overview](https://training-docs.cerebras.ai/rel-2.10.0/model-zoo/model-zoo-overview) - How the Model Zoo is organized and how to port your own models.
+- [Fine-tune your first model](https://training-docs.cerebras.ai/rel-2.8.0/getting-started/fine-tune-your-first-model) - Preprocess data, fine-tune and convert checkpoints to and from Hugging Face.
+- [ALCF getting started](https://docs.alcf.anl.gov/ai-testbed/cerebras/getting-started/) - Connect to Argonne's CS-3 cluster and run jobs.
+- [ALCF example programs](https://docs.alcf.anl.gov/ai-testbed/cerebras/example-programs/) - BERT, GPT-J and other Model Zoo runs with the cszoo CLI.
+- [gigaGPT](https://github.com/Cerebras/gigaGPT) - Small code base for training large GPT models.
+- [DocChat](https://github.com/Cerebras/DocChat) - Recipe for a conversational document QA model trained in a few hours.
+- [online-normalization](https://github.com/Cerebras/online-normalization) - Companion code for the Online Normalization paper.
+- [Sparse-IFT](https://github.com/CerebrasResearch/Sparse-IFT) - Sparse iso-FLOP transformations for training efficiency.
+- [nanoGNS](https://github.com/CerebrasResearch/nanoGNS) - Minimal per-example gradient-norm methods for measuring gradient noise scale.
+- [reap](https://github.com/CerebrasResearch/reap) - Router-weighted Expert Activation Pruning for compressing mixture-of-experts models.
+
+## Open Models and Datasets
+
+- [REAP model collection](https://huggingface.co/collections/cerebras/cerebras-reap) - Expert-pruned versions of large MoE models such as GLM-4.7, MiniMax-M2.5 and Qwen3-Coder.
+- [Llama3-DocChat-1.0-8B](https://huggingface.co/cerebras/Llama3-DocChat-1.0-8B) - Conversational document QA model.
+- [BTLM-3B-8K base](https://huggingface.co/cerebras/btlm-3b-8k-base) - 3B model with 8K context trained on SlimPajama.
+- [SlimPajama-627B](https://huggingface.co/datasets/cerebras/SlimPajama-627B) - Cleaned and deduplicated 627B-token pretraining corpus.
+- [ExomeBench dataset](https://huggingface.co/datasets/cerebras/exome_bench) - Benchmark for clinical genomics.
+- [exome_bench](https://github.com/Cerebras/exome_bench) - Code for the ExomeBench benchmark.
+- [Synth-Long-SFT32K](https://huggingface.co/datasets/cerebras/Synth-Long-SFT32K) - Synthetic long-context fine-tuning dataset.
 
 ## Community
 
