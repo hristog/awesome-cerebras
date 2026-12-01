@@ -21,7 +21,7 @@ jobs:
 
       - name: Check listed GitHub repositories
         id: health
-        run: python scripts/repo_health.py readme.md --report health/report.md
+        run: python scripts/repo_health.py README.md --report health/report.md
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
