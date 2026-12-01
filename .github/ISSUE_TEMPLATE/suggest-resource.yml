@@ -1,0 +1,43 @@
+name: Suggest a resource
+description: Propose a link to be added to the list.
+title: "Add: "
+labels: [suggestion]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      description: Canonical URL (GitHub repo, arXiv abstract or official docs page).
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Official Resources
+        - Inference
+        - Wafer-Scale Programming
+        - Training and Model Zoo
+        - Open Models and Datasets
+        - Research Papers
+        - Hardware Access
+        - Programs and Funding
+        - Learning
+        - Community
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs here
+      description: What it does and how it uses Cerebras. Mention the SDK release for CSL projects.
+    validations:
+      required: true
+  - type: checkboxes
+    id: own
+    attributes:
+      label: Disclosure
+      options:
+        - label: This is my own project.

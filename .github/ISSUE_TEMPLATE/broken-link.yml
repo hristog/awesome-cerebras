@@ -1,0 +1,18 @@
+name: Report a broken or outdated entry
+description: A link is dead, moved, archived or described incorrectly.
+title: "Fix: "
+labels: [broken-link]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong
+      description: Include the new URL if the resource moved.
+    validations:
+      required: true
