@@ -55,7 +55,7 @@ This list is community-maintained and is not affiliated with or endorsed by Cere
 - [Choose a model](https://inference-docs.cerebras.ai/models/choose-a-model) - Pick a model by use case.
 - [OpenAI compatibility](https://inference-docs.cerebras.ai/resources/openai) - Point existing OpenAI clients at the Cerebras endpoint.
 - [Designing for Cerebras](https://inference-docs.cerebras.ai/resources/designing-for-cerebras) - Product patterns that take advantage of very fast generation.
-- [Rate limits](https://inference-docs.cerebras.ai/support/rate-limits) - Request and token limits per tier, applied per organization.
+- [Rate limits](https://inference-docs.cerebras.ai/support/rate-limits) - Request and token limits per tier, applied per organisation.
 - [Pricing](https://inference-docs.cerebras.ai/support/pricing) - Per-token prices by model and tier.
 - [Structured outputs](https://inference-docs.cerebras.ai/capabilities/structured-outputs) - Constrain responses to a JSON schema.
 - [Tool calling](https://inference-docs.cerebras.ai/capabilities/tool-use) - Let models call your functions.
@@ -125,7 +125,7 @@ This list is community-maintained and is not affiliated with or endorsed by Cere
 - [Inference cookbook](https://inference-docs.cerebras.ai/cookbook) - Recipes for agents, voice, research and retrieval.
 - [Realtime voice translation agent](https://inference-docs.cerebras.ai/cookbook/agents/realtime-voice-translation) - Speech-to-speech translation recipe.
 - [Build your own Perplexity](https://inference-docs.cerebras.ai/cookbook/agents/build-your-own-perplexity) - Search-grounded answer engine with Exa.
-- [Gist memory ReadAgent](https://inference-docs.cerebras.ai/cookbook/agents/gist-memory) - Summarize and search documents longer than the context window.
+- [Gist memory ReadAgent](https://inference-docs.cerebras.ai/cookbook/agents/gist-memory) - Summarise and search documents longer than the context window.
 - [cerebras-openrouter-hackathon-rag-system](https://github.com/colesmcintosh/cerebras-openrouter-hackathon-rag-system) - Retrieval system over the Cerebras docs, built at a hackathon.
 
 ## Wafer-Scale Programming
@@ -156,7 +156,7 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 - [WSE_FE](https://github.com/dirk-netl/WSE_FE) - Python API for solving field equations on the WSE.
 - [CereMath](https://github.com/ElBi21/CereMath) - Machine learning kernels for the WSE, built as a BSc thesis.
 - [csl-pp-cgo27-artifact](https://github.com/esa-tu-darmstadt/csl-pp-cgo27-artifact) - Artifact for the CGO '27 paper on structured coroutines for the WSE.
-- [isca2026-busybarn-artifact](https://github.com/redbird-arch/isca2026-busybarn-artifact) - Mapping, communication and fault-tolerance optimizations for wafer-scale LLM inference.
+- [isca2026-busybarn-artifact](https://github.com/redbird-arch/isca2026-busybarn-artifact) - Mapping, communication and fault-tolerance optimisations for wafer-scale LLM inference.
 
 ### Kernels and Applications
 
@@ -184,7 +184,7 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 ## Training and Model Zoo
 
 - [modelzoo](https://github.com/Cerebras/modelzoo) - Official PyTorch reference models, data tools and configs for Wafer-Scale Clusters.
-- [Model Zoo overview](https://training-docs.cerebras.ai/rel-2.10.0/model-zoo/model-zoo-overview) - How the Model Zoo is organized and how to port your own models.
+- [Model Zoo overview](https://training-docs.cerebras.ai/rel-2.10.0/model-zoo/model-zoo-overview) - How the Model Zoo is organised and how to port your own models.
 - [Fine-tune your first model](https://training-docs.cerebras.ai/rel-2.8.0/getting-started/fine-tune-your-first-model) - Preprocess data, fine-tune and convert checkpoints to and from Hugging Face.
 - [ALCF getting started](https://docs.alcf.anl.gov/ai-testbed/cerebras/getting-started/) - Connect to Argonne's CS-3 cluster and run jobs.
 - [ALCF example programs](https://docs.alcf.anl.gov/ai-testbed/cerebras/example-programs/) - BERT, GPT-J and other Model Zoo runs with the cszoo CLI.
@@ -235,7 +235,7 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 
 - [An MLIR Lowering Pipeline for Stencils at Wafer-Scale](https://arxiv.org/abs/2601.17754) - Compile stencil DSLs to CSL through MLIR and xDSL (ASPLOS '26).
 - [SpaDA: A Spatial Dataflow Architecture Programming Language](https://arxiv.org/abs/2511.09447) - Language design for spatial dataflow chips (SC26).
-- [Fabrica](https://arxiv.org/abs/2608.25124) - Agentic CUDA-to-CSL translation and optimization (SC26 Workshops).
+- [Fabrica](https://arxiv.org/abs/2608.25124) - Agentic CUDA-to-CSL translation and optimisation (SC26 Workshops).
 - [TensorFlow as a DSL for stencil-based computation on the Cerebras WSE](https://arxiv.org/abs/2210.04795) - Early EPCC study on CS-1.
 - [A System Level Compiler for Massively-Parallel, Spatial, Dataflow Architectures](https://arxiv.org/abs/2506.15875) - Compiler design for spatial dataflow hardware.
 
