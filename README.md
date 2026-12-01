@@ -268,7 +268,7 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 
 - [Discord](https://discord.com/invite/ZqvYS2e2rY) - Main developer chat, where online hackathons run.
 - [Discourse forum](https://discourse.cerebras.net) - Long-form questions and answers, mainly for SDK users.
-- [Events](https://www.cerebras.ai/events) - Meetups, conferences and webinars.
+- [Events](https://www.cerebras.ai/events) - Meetups, conferences and webinars. Currently, redirecting to https://www.cerebras.ai.
 - [YouTube](https://www.youtube.com/@Cerebras) - Talks and demos.
 - [X](https://x.com/Cerebras) - Announcements.
 - [r/Cerebras](https://www.reddit.com/r/Cerebras/) - Community-run subreddit.
