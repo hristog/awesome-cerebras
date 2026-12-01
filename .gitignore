@@ -1,0 +1,5 @@
+# Output from CI jobs when run locally
+lychee/
+health/
+.lycheecache
+__pycache__/
