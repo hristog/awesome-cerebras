@@ -29,6 +29,7 @@ This list is community-maintained and is not affiliated with or endorsed by Cere
   - [Scientific Computing](#scientific-computing)
   - [Compilers and Systems](#compilers-and-systems)
 - [Hardware Access](#hardware-access)
+- [Programmes and Funding](#programmes-and-funding)
 - [Learning](#learning)
 - [Community](#community)
 
@@ -247,6 +248,15 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 - [PSC Neocortex](https://www.psc.edu/resources/neocortex/) - CS-3 at the Pittsburgh Supercomputing Center, free for non-proprietary research.
 - [Neocortex allocations](https://www.psc.edu/resources/neocortex/allocations/) - Eligibility and how to apply.
 - [Helmut Schmidt University CS-3](https://www.hsu-hh.de/hpccp/installation-process-cerebras-cs-3/) - Two-node CS-3 installation in Hamburg.
+
+## Programmes and Funding
+
+- [Early Access Program](https://www.cerebras.ai/early-access) - Private preview of new models, free credits and a showcase for demos.
+- [Ambassador Program](https://www.cerebras.ai/ambassadors) - Compute credits and an event budget for running Cafe Compute meetups in your city.
+- [Startup Deal](https://www.cerebras.ai/startup-deal) - Up to $22.5k of inference credits plus priority support for startups.
+- [Internships](https://www.cerebras.ai/interns) - Student internships lasting 12 weeks to 18 months.
+- [Careers](https://www.cerebras.ai/join-us) - Open roles at Cerebras.
+- [Inference Research Grant](https://cerebras.ai/blog/grantfrp) - Credit grants for faculty-led research; the 2024–25 round is closed.
 
 ## Learning
 
