@@ -28,6 +28,7 @@ This list is community-maintained and is not affiliated with or endorsed by Cere
   - [Language Models](#language-models)
   - [Scientific Computing](#scientific-computing)
   - [Compilers and Systems](#compilers-and-systems)
+- [Hardware Access](#hardware-access)
 - [Learning](#learning)
 - [Community](#community)
 
@@ -237,6 +238,15 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 - [Fabrica](https://arxiv.org/abs/2608.25124) - Agentic CUDA-to-CSL translation and optimization (SC26 Workshops).
 - [TensorFlow as a DSL for stencil-based computation on the Cerebras WSE](https://arxiv.org/abs/2210.04795) - Early EPCC study on CS-1.
 - [A System Level Compiler for Massively-Parallel, Spatial, Dataflow Architectures](https://arxiv.org/abs/2506.15875) - Compiler design for spatial dataflow hardware.
+
+## Hardware Access
+
+- [Cerebras Cloud](https://cloud.cerebras.ai) - Self-serve inference API with a free trial credit.
+- [EIDF Cerebras service](https://docs.eidf.ac.uk/services/cerebras/access/) - Four CS-3 systems at EPCC in Edinburgh; access by arrangement through the EIDF portal.
+- [ALCF AI Testbed](https://alcf.anl.gov/support-center/facility-updates/cerebras-cs-3-and-sambanova-sn40l-systems-now-available-users) - CS-3 cluster at Argonne for research projects with an allocation.
+- [PSC Neocortex](https://www.psc.edu/resources/neocortex/) - CS-3 at the Pittsburgh Supercomputing Center, free for non-proprietary research.
+- [Neocortex allocations](https://www.psc.edu/resources/neocortex/allocations/) - Eligibility and how to apply.
+- [Helmut Schmidt University CS-3](https://www.hsu-hh.de/hpccp/installation-process-cerebras-cs-3/) - Two-node CS-3 installation in Hamburg.
 
 ## Learning
 
