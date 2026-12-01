@@ -24,6 +24,11 @@ This list is community-maintained and is not affiliated with or endorsed by Cere
   - [Tutorials](#tutorials)
 - [Training and Model Zoo](#training-and-model-zoo)
 - [Open Models and Datasets](#open-models-and-datasets)
+- [Research Papers](#research-papers)
+  - [Language Models](#language-models)
+  - [Scientific Computing](#scientific-computing)
+  - [Compilers and Systems](#compilers-and-systems)
+- [Learning](#learning)
 - [Community](#community)
 
 ## Official Resources
@@ -198,6 +203,46 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 - [ExomeBench dataset](https://huggingface.co/datasets/cerebras/exome_bench) - Benchmark for clinical genomics.
 - [exome_bench](https://github.com/Cerebras/exome_bench) - Code for the ExomeBench benchmark.
 - [Synth-Long-SFT32K](https://huggingface.co/datasets/cerebras/Synth-Long-SFT32K) - Synthetic long-context fine-tuning dataset.
+
+## Research Papers
+
+### Language Models
+
+- [Cerebras-GPT](https://arxiv.org/abs/2304.03208) - Open compute-optimal models from 111M to 13B parameters trained on a Wafer-Scale Cluster.
+- [BTLM-3B-8K](https://arxiv.org/abs/2309.11568) - 7B-class performance in a 3B-parameter model.
+- [REAP the Experts](https://arxiv.org/abs/2510.13999) - Why pruning beats merging for one-shot MoE compression (ICLR 2026).
+- [WaferLLM: Large Language Model Inference at Wafer Scale](https://arxiv.org/abs/2502.04563) - Inference system design for wafer-scale chips (OSDI '25).
+- [MeshRT](https://arxiv.org/abs/2611.08508) - Compile-time governed wafer-scale runtime for low-latency inference (SOSP '26).
+- [Benchmarking the Performance of Large Language Models on the Cerebras Wafer Scale Engine](https://arxiv.org/abs/2409.00287) - Training and inference measurements on WSE-2.
+
+### Scientific Computing
+
+- [Fast Stencil-Code Computation on a Wafer-Scale Processor](https://arxiv.org/abs/2010.03660) - BiCGStab at 0.86 PFLOPS on a single CS-1.
+- [Scalable Distributed High-Order Stencil Computations](https://arxiv.org/abs/2204.03775) - Stencil algorithm with TotalEnergies that turns a memory-bound workload compute-bound on WSE-2 (SC22).
+- [Wafer-Scale Fast Fourier Transforms](https://arxiv.org/abs/2209.15040) - 1D, 2D and 3D FFTs on CS-2 (ICS '23).
+- [Slide FFT on a homogeneous mesh in wafer-scale computing](https://arxiv.org/abs/2401.05427) - FFTs for low signal-to-noise searches in astronomy.
+- [Efficient algorithms for Monte Carlo particle transport on AI accelerator hardware](https://arxiv.org/abs/2311.01739) - Computer Physics Communications, 2024.
+- [Breaking the Molecular Dynamics Timescale Barrier Using a Wafer-Scale System](https://arxiv.org/abs/2405.07898) - Molecular dynamics with one core per atom, with Sandia, Livermore and Los Alamos.
+- [Breaking the mold](https://arxiv.org/abs/2411.10532) - Follow-up molecular dynamics work reaching over a million steps per second.
+- [Matrix-Free Finite Volume Kernels on a Dataflow Architecture](https://arxiv.org/abs/2408.03452) - Carbon storage simulation kernels (SC24).
+- [Near-Optimal Wafer-Scale Reduce](https://arxiv.org/abs/2404.15888) - Performance model and new Reduce and AllReduce algorithms (HPDC '24).
+- [Trackable Agent-based Evolution Models at Wafer Scale](https://arxiv.org/abs/2404.10861) - Digital evolution experiments on the WSE (ALIFE 2024).
+- [Exploring Sparse Matrix Multiplication Operations on Cerebras CS-3 Platforms](https://arxiv.org/abs/2604.27985) - Sparse kernels on CS-3 (SC26 Workshops).
+- [Stencil Computations on Cerebras Wafer-Scale Engine](https://arxiv.org/abs/2605.07954) - Stencil study, 2026 preprint.
+
+### Compilers and Systems
+
+- [An MLIR Lowering Pipeline for Stencils at Wafer-Scale](https://arxiv.org/abs/2601.17754) - Compile stencil DSLs to CSL through MLIR and xDSL (ASPLOS '26).
+- [SpaDA: A Spatial Dataflow Architecture Programming Language](https://arxiv.org/abs/2511.09447) - Language design for spatial dataflow chips (SC26).
+- [Fabrica](https://arxiv.org/abs/2608.25124) - Agentic CUDA-to-CSL translation and optimization (SC26 Workshops).
+- [TensorFlow as a DSL for stencil-based computation on the Cerebras WSE](https://arxiv.org/abs/2210.04795) - Early EPCC study on CS-1.
+- [A System Level Compiler for Massively-Parallel, Spatial, Dataflow Architectures](https://arxiv.org/abs/2506.15875) - Compiler design for spatial dataflow hardware.
+
+## Learning
+
+- [Fast LLM Inference with Cerebras](https://www.deeplearning.ai/courses/fast-llm-inference-with-cerebras) - DeepLearning.AI short course.
+- [Neocortex training](https://www.psc.edu/resources/neocortex/neocortex-training/) - Training materials from the Pittsburgh Supercomputing Center.
+- [Cerebras blog](https://www.cerebras.ai/blog) - Launches, research and technical deep dives.
 
 ## Community
 
