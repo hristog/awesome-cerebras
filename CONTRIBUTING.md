@@ -41,4 +41,4 @@ Broken links, archived repositories and outdated descriptions are reported autom
 
 ## Code of conduct
 
-By contributing you agree to follow the [code of conduct](code-of-conduct.md).
+By contributing you agree to follow the [code of conduct](CODE_OF_CONDUCT.md).
