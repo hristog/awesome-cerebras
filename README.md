@@ -275,4 +275,4 @@ The Cerebras SDK lets you write your own kernels in CSL, a C-like dataflow langu
 
 ## Contributing
 
-Contributions are welcome. Read the [contribution guidelines](contributing.md) first.
+Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first.

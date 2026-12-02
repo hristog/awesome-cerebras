@@ -14,7 +14,7 @@ exclude = [
   "^https://www\\.reddit\\.com/",
   "^https://discord\\.com/invite/",
   "^https://cloud\\.cerebras\\.ai",
-  # Relative GitHub UI links in contributing.md only resolve on github.com.
+  # Relative GitHub UI links in CONTRIBUTING.md only resolve on github.com.
   "issues/new/choose",
 ]
 
